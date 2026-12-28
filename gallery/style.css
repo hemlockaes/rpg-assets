@@ -1,17 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap');
 
-@font-face {
-    font-family: "unifrakturcook-v25-latin-700";
-    src: url("./fonts/unifrakturcook-v25-latin-700.woff2") format("woff2");
-    font-weight: normal;
-    font-style: normal;
-}
 
 :root {
-    --bg1: #141419;
-    --bg2: #1d1d29;
-    --bg3: #3a3a55;
-    --bg4: #616a75;
+    --bg1: #212121;
+    --bg2: #291d1d;
+    --bg3: #302e2e;
+    --bg4: #525151;
     --tx1: #d2d1c1;
 }
 
@@ -29,7 +24,7 @@ body {
 }
 
 h1 {
-    font-family: "Astone Nouvea";
+    font-family: "UnifrakturCook";
     font-size: 42px;
 }
 
