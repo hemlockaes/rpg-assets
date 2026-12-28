@@ -2,8 +2,8 @@
 @import url('https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap');
 
 @font-face {
-    font-family: "UnifrakturCook";
-src: url("./fonts/UnifrakturCook-Bold.ttf") format("ttf");
+    font-family: "UnifrakturCook-Bold";
+    src: url("./fonts/UnifrakturCook-Bold.ttf") format("ttf");
     font-weight: normal;
     font-style: normal;
 }
